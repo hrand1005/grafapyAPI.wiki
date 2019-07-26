@@ -24,3 +24,13 @@ url = https://example/api/dashboards/uid/
 uid = pCtyz4HZk
 retrievedDash = DashBoard(url=url, uid=uid, token=token)
 ```
+### json example
+You need only ensure that JSON is set to equal a json string.
+```python
+path = "/home/hrand1/dashboard.json"
+jDash = open(path)
+JSON = jDash.read()
+jDash.close()
+jsonDash = DashBoard(JSON=JSON, token=token)
+```
+Note that, while token is not a required argument, it is necessary for pushing your dashboard to grafana.
