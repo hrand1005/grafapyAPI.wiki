@@ -16,7 +16,7 @@ The constructor of your DashBoard object.
 | panelHeight<br>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelHeight=8_ | Sets the height for the panels in your DashBoard. All panels will be of equal height.|
 
 NOTE: If a uid is set, a DashBoard object will be initialized using provided token and url to retrieve an existing Grafana dashboard. uid, token and url must all be set to do this! If no uid is set, the DashBoard may be initialized with a json file by setting the JSON parameter. If neither uid or JSON are set, then a new DashBoard will be created with the other optional arguments. 
-## uid example
+### uid example
 Make sure uid, token, and url are set. Here's what initializing a DashBoard with this url would look like:
 FULL URL = https://example/api/dashboards/uid/pCtyz4HZk
 ```python
