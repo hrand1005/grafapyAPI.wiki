@@ -33,4 +33,11 @@ JSON = jDash.read()
 jDash.close()
 jsonDash = DashBoard(JSON=JSON, token=token)
 ```
-Note that, while token is not a required argument, it is necessary for pushing your dashboard to grafana.
+NOTE: While token is not a required argument, it is necessary for pushing your dashboard to grafana.
+
+### new DashBoard example
+You _could_ create a new DashBoard object with no arguments at all. But a typical use might look like this:
+```python
+newDashBoard = DashBoard(title="My Dash", token=token, panelsPerRow=8, panelHeight=6)
+```
+NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerRow equal a factor of 24 lends itself more nicely to modifying a dashboard in the Grafana application. Editing panels of other lengths can cause spacing issues.
