@@ -4,6 +4,7 @@ The grafapy DashBoard object is designed to reflect it's function in Grafana. St
 
 # DashBoard()
 The constructor of your DashBoard object.
+
 | Parameter                               | Description                                                                                                                                                           |
 |-----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | title    default: title="title"         | the title of your dashboard                                                                                                                                           |
