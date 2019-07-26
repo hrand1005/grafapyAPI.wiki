@@ -1,7 +1,7 @@
 Panels
 
-GraphPanels
+# GraphPanels
 
-SingleStatPanels
+# SingleStatPanels
 
-MathStatPanels
+# MathStatPanels
