@@ -27,7 +27,7 @@ retrievedDash = DashBoard(url=url, uid=uid, token=token)
 ### json example
 You need only ensure that JSON is set to equal a json string.
 ```python
-path = "/home/hrand1/dashboard.json"
+path = "/tmp/dashboard.json"
 jDash = open(path)
 JSON = jDash.read()
 jDash.close()
