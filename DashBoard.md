@@ -6,7 +6,7 @@ The grafapy DashBoard object is designed to reflect it's function in Grafana. St
 The constructor of your DashBoard object.
 
 | Parameter                               | Description                                                                                                                                                           |
-|-----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | title<br>    _default: title="title"_         | the title of your dashboard                                                                                                                                           |
 | uid<br>    _default: uid=None_                | set uid in conjunction with token and url to create a dashboard object from an existing grafana dashboard                                                             |
 | token<br>    _default: token=None_            | necessary authentication to push  DashBoard objects to Grafana see Grafana documentation for details                                                                  |
