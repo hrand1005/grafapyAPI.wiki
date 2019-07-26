@@ -13,3 +13,4 @@ The constructor of your DashBoard object.
 | url<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_url=None_                | Set this equal to the existing DashBoard you wish to retrieve. Note: do not include uid in this url.|
 | JSON<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_              | Use this option to load a DashBoard from a json file. Note: not all panel types are supported by  grafapy, so not all panels will be initialized as objects. |
 | panelsPerRow<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelsPerRow=2_ | Sets the number of panels per row in your DashBoard. All panels will be of equal length.|
+| panelHeight<br>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelHeight=8_ | Sets the height for the panels in your DashBoard. All panels will be of equal height.|
