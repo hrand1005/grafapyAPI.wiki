@@ -7,7 +7,7 @@ The constructor of your DashBoard object.
 
 | Parameter                               | Description                                                                                                                                                           |
 |-----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| title    default: title="title"         | the title of your dashboard                                                                                                                                           |
+| title<br>    _default: title="title"_         | the title of your dashboard                                                                                                                                           |
 | uid    default: uid=None                | set uid in conjunction with token and url to create a dashboard object from an existing grafana dashboard                                                             |
 | token    default: token=None            | necessary authentication to push  DashBoard objects to Grafana see Grafana documentation for details                                                                  |
 | url    default: url=None                | set this equal to the existing  DashBoard you wish to retrieve Note: do not include uid in this url                                                                   |
