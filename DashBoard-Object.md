@@ -40,5 +40,5 @@ You _could_ create a new DashBoard object with no arguments at all. But a typica
 ```python
 newDashBoard = DashBoard(title="My Dash", token=token, panelsPerRow=8, panelHeight=6)
 ```
-NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerRow equal a factor of 24 lends itself more nicely to modifying a dashboard in the Grafana application. Editing panels of other lengths can cause spacing issues.
+NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerRow equal a factor of 24 makes it easier to modify a dashboard later in the Grafana application. Editing panels of other lengths can cause spacing issues.
 
