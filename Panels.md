@@ -41,4 +41,6 @@ For more concrete applications, see our [examples](https://github.com/hrand1005/
 
 # Common methods
 
+## addQueries(queryArray)
+
 ### units
