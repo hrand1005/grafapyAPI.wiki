@@ -63,7 +63,7 @@ d.addPanels(["panel1", "panel2", "panel3"])
 
 |Parameters/Defaults|Description|
 |---|---|
-|None|Returns a list of supported panels contained within the DashBoard object|
+|None|Returns a list of [supported panels](https://github.com/hrand1005/grafapyAPI/wiki/Panels) contained within the DashBoard object|
 
 ### getPanels example
 Simply call this method on an existing DashBoard object to get a list of panels.
