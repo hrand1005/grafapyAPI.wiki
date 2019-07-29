@@ -31,6 +31,7 @@ NOTE: If you provide a JSON argument, your panel will be initialized from the JS
 Given a DashBoard 'd' and Queries 'q' and 'q1'...
 ```python
 myPanel = GraphPanel(title="New GraphPanel", queryArray=[q, q1], yAxesLeftMinMax=[0, 100], absLink="exampleURL", units="decbytes")
+d.addPanels([myPanel])
 ```
 For more concrete applications, see our [examples](https://github.com/hrand1005/grafapyAPI/tree/master/examples).
 
