@@ -8,7 +8,8 @@ Contents
 
 # GraphPanels
 
-GraphPanels create graphs of your data, where each [Query](https://github.com/hrand1005/grafapyAPI/wiki/Queries) makes up one plot. Graph panels work well in grafana because they can show a user multiple queries at once over a time period of their choice, which can be selected at the top right corner of a dashboard. (Include picture example)
+GraphPanels create graphs of your data, where each [Query](https://github.com/hrand1005/grafapyAPI/wiki/Queries) makes up one plot. Graph panels work well in grafana because they can show a user multiple queries at once over a time period of their choice, which can be selected at the top right corner of a dashboard:
+![alt text](https://raw.githubusercontent.com/hrand1005/grafapyAPI/master/pictures/dashboardTopRight.png "time select")
 
 ## GraphPanel()
 
