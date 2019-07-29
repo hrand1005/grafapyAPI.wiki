@@ -1,4 +1,3 @@
-DashBoard Object Documentation
 
 #### Methods
 
