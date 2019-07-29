@@ -59,6 +59,14 @@ panel3 = MathStatPanel()
 d.addPanels(["panel1", "panel2", "panel3"])
 ```
 
+# exportToJSON()
+
+|Parameters/Defaults|Description|
+|---|---|
+|None|returns this DashBoard in a json string|
+
+Returns a json string of this DashBoard, compatible with grafana. This can be useful for exporting/importing DashBoards in grafana from JSON files.
+
 # getPanels()
 
 |Parameters/Defaults|Description|
@@ -116,3 +124,10 @@ Removes all panels with the given title names from the DashBoard. This method ca
 "No panels with those titles found in your dashboard!"
 ```
 
+# rename(title)
+
+|Parameters/Defaults|Description|
+|---|---|
+|title| The title you wish to give your DashBoard|
+
+Changes your DashBoard's title to the provided string.
