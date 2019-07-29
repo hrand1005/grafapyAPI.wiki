@@ -23,7 +23,7 @@ GraphPanels create graphs of your data, where each [Query](https://github.com/hr
 
 NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()]().
 
-## new GraphPanel example
+### new GraphPanel example
 
 # SingleStatPanels
 
