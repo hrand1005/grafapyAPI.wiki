@@ -3,9 +3,9 @@ DashBoard Object Documentation
 #### Methods
 
 + [DashBoard()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard)
-++ [uid example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#uid-example)
-++ [json example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#json-example)
-++ [new DashBoard example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#new-dashboard-example)
+   + [uid example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#uid-example)
+   + [json example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#json-example)
+   + [new DashBoard example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#new-dashboard-example)
 + [addPanels()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#addpanelspanelarray)
 + [exportToJSON()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#exporttojson)
 + [getPanels()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#getpanels)
