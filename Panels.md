@@ -26,3 +26,5 @@ GraphPanels create graphs of your data, where each [Query](https://github.com/hr
 # MathStatPanels
 
 # Common methods
+
+### units
