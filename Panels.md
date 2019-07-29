@@ -24,7 +24,7 @@ Constructor of your GraphPanel object.
 |absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Absolute link that can be accessed by clicking on this panel.|
 |units <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_| String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units](https://github.com/hrand1005/grafapyAPI/wiki/Panels#units) for details.|
 
-NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()]().
+NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray).
 
 ### new GraphPanel example
 
