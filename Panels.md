@@ -19,7 +19,7 @@ GraphPanels create graphs of your data, where each [Query](https://github.com/hr
 |yAxesLeftMinMax <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_yAxesLeftMinMax=None_| Two item array to set respective min/max values at the left hand side of your graph.|
 |JSON <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_| String argument for initializing panel with a json.|
 |absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Absolute link that can be accessed by clicking on this panel.|
-|units <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_| String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units]() for details.|
+|units <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_| String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units](https://github.com/hrand1005/grafapyAPI/wiki/Panels#units) for details.|
 
 # SingleStatPanels
 
