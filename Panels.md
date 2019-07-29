@@ -4,7 +4,7 @@ Contents
 + [GraphPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#graphpanels)
 + [SingleStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#singlestatpanels)
 + [MathStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanels)
-+ [Common Methods]
++ [Common Methods](https://github.com/hrand1005/grafapyAPI/wiki/Panels#common-methods)
 
 # GraphPanels
 
