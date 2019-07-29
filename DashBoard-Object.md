@@ -42,3 +42,9 @@ newDashBoard = DashBoard(title="My Dash", token=token, panelsPerRow=8, panelHeig
 ```
 NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerRow equal a factor of 24 makes it easier to modify a dashboard later in the Grafana application. Editing panels of other lengths can cause spacing issues.
 
+# addPanels(panelArray)
+
+|Parameters/Defaults|Description|
+|---|---|
+|panelArray| An array of panel objects to be added to your dashboard. |
+
