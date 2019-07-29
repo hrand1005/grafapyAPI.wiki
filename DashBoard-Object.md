@@ -59,4 +59,20 @@ panel3 = MathStatPanel()
 d.addPanels(["panel1", "panel2", "panel3"])
 ```
 
+# getPanels()
+
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns a list of supported panels contained within the DashBoard object|
+
+### getPanels example
+Simply call this method on an existing DashBoard object to get a list of panels.
+```python
+myPanels = myDash.getPanels()
+if len(myPanels)==0:
+   print("This DashBoard has no Panels! :(")
+else:
+   print("This Dashboard has Panels! :)")
+```
+
 
