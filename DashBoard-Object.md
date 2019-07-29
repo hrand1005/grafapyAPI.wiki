@@ -46,5 +46,5 @@ NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerR
 
 |Parameters/Defaults|Description|
 |---|---|
-|panelArray| An array of panel objects to be added to your dashboard. |
+|panelArray| A list of panel objects to be added to your dashboard. |
 
