@@ -13,6 +13,7 @@ GraphPanels create graphs of your data, where each [Query](https://github.com/hr
 
 ## GraphPanel()
 
+Constructor of your GraphPanel object.
 |Parameters/Defaults|Description|
 |---|---|
 |title <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_title="title"_| The title of your panel.|
