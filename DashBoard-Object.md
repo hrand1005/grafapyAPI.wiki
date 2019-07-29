@@ -81,7 +81,10 @@ else:
 |---|---|
 |hostNameArray| A list of host names|
 
-Removes all panels with the given host names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that no gaps in the panel layout. If no such host names are found in the dashboard's panels, prints "No panels with those hosts found in your dashboard!".
+Removes all panels with the given host names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that no gaps in the panel layout. If no such host names are found in the dashboard's panels, prints the following:
+```python
+"No panels with those hosts found in your dashboard!"
+```
 
 # removePanelsByItem(itemNameArray)
 
@@ -89,7 +92,10 @@ Removes all panels with the given host names from the DashBoard. This method cau
 |---|---|
 |itemNameArray| A list of item names|
 
-Removes all panels with the given item names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that there are no gaps in the panel layout. If no such item names are found in the dashboard's panels, prints "No panels with those items found in your dashboard!".
+Removes all panels with the given item names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that there are no gaps in the panel layout. If no such item names are found in the dashboard's panels, prints the following:
+```python
+"No panels with those items found in your dashboard!"
+```
 
 # removePanelsByTitle(titleArray)
 
@@ -97,13 +103,16 @@ Removes all panels with the given item names from the DashBoard. This method cau
 |---|---|
 |titleArray| A list of title names|
 
-Removes all panels with the given title names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that there are no gaps in the panel layout. If no such title names are found in the dashboard's panels, prints "No panels with those titles found in your dashboard!".
+Removes all panels with the given title names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that there are no gaps in the panel layout. If no such title names are found in the dashboard's panels, prints the following: 
+```python
+"No panels with those titles found in your dashboard!"
+```
 
 # push(postURL=None)
 
 |Parameters/Defaults|Description|
 |---|---|
-|postURL <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_postURL=None_| Address where your DashBoard will be posted. If not provided, this parameter gets set to equal the [url provided in the DashBoard constructor]().|
+|postURL <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_postURL=None_| Address where your DashBoard will be posted. If not provided, this parameter gets set to equal the [url provided in the DashBoard constructor](https://github.com/hrand1005/grafapyAPI/wiki/DashBoard-Object#dashboard).|
 
-This method pushes your DashBoard to grafana. A url must be set either through the DashBoard's constructor or this method in order to push to grafana. If the pushed DashBoard matches title/uid of an existing DashBoard, it the existing DashBoard will be overwritten.
+This method pushes your DashBoard to grafana. A url must be set either through the [DashBoard's constructor](https://github.com/hrand1005/grafapyAPI/wiki/DashBoard-Object#dashboard) or this method's argument in order to push to grafana. If the pushed DashBoard matches title/uid of an existing DashBoard, the existing DashBoard will be overwritten.
 
