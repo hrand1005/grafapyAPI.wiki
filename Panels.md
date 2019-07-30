@@ -47,8 +47,7 @@ The constructor of your SingleStatPanel object.
 |---|---|
 |title<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_title="title"_| The title of your panel|
 |queryArray<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_|A list of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be displayed. Note that SingleStatPanels can only display one Query at a time!|
-|valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| An array of dictionaries that maps certain values to text in your panel. Example: <br>valueMaps=[
-        {
+|valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| An array of dictionaries that maps certain values to text in your panel. Example: <br>valueMaps=[{
           "op": "=",
           "text": "Down :(",
           "value": "null"
