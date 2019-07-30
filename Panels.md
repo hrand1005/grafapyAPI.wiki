@@ -137,6 +137,9 @@ The constructor for your MathStatPanel object. This constructor supports all of 
 |---|---|
 |math<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_math=""_|String argument that performs an operation on the panel's Queries, using each Query's alias as a variable name.|
 
+### MathStatPanel example
+
+
 
 # Common methods
 
