@@ -52,7 +52,7 @@ The constructor of your SingleStatPanel object.
 |fontSize<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_fontSize="100%"_| A string (with "%") defining the fontSize of your main value displayed on the SingleStatPanel. |
 |colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"]<br> See our [colors example]() for details.|
 |thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50"<br> See our [colors example]() for details.|
-|units<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_|String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units](https://github.com/hrand1005/grafapyAPI/wiki/Panels#units) for details.|
+|units<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_|String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application.|
 |JSON<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_|String argument for initializing panel with a json.|
 |decimals<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_decimals=None_|Integer argument to set the number of decimals displayed in your panel|
 |sparkline<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_sparkline=None_|Set to _True_ to activate the SingleStatPanel's sparklines option. INCLUDE PICTURE HERE|
@@ -131,5 +131,3 @@ To see completed code utilizing colors and thresholds, check out our [examples](
 # Common methods
 
 ## addQueries(queryArray)
-
-### units
