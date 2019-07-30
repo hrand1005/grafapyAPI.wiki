@@ -18,7 +18,7 @@ The constructor of your GraphPanel object.
 |Parameters/Defaults|Description|
 |---|---|
 |title <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_title="title"_| The title of your panel.|
-|queryArray <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_| A list of Query objects to be displayed.|
+|queryArray <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_| A list of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be displayed.|
 |yAxesLeftMinMax <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_yAxesLeftMinMax=None_| Two item array to set respective min/max values at the left hand side of your graph.|
 |JSON <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_| String argument for initializing panel with a json.|
 |absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Absolute link that can be accessed by clicking on this panel.|
@@ -42,6 +42,15 @@ SingleStatPanels show a particular piece of data, and can only display one [Quer
 ## SingleStatPanel()
 
 The constructor of your SingleStatPanel object.
+
+|Parameters/Defaults|Description|
+|---|---|
+|title<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_title="title"_| The title of your panel|
+|queryArray<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_|A list of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be displayed. Note that SingleStatPanels can only display one Query at a time!|
+|valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| A dictionary that maps certain values to text in your panel. Example (include example here)|
+|rangeMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_rangeMaps=None_| A dictionary that maps ranges of values to text in your panel. Example (include example here)|
+|fontSize<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_fontSize="100%"| A string (with "%") defining the fontSize of your main value displayed on the SingleStatPanel. |
+|colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"] See our [colors example]() for details.
 
 # MathStatPanels
 
