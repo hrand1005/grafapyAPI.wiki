@@ -98,6 +98,18 @@ rangeMap = [{ "from": "0",
 myPanel = SingleStatPanel(... rangeMaps=rangeMap ...)
 ```
 
+### colors
+
+Setting colors in SingleStatPanels can make your dashboards look prettier, but they can also be used in conjunction with thresholds in order to draw a viewer's attention to irregularities and special values. grafapy currently supports the following colors: <br>
++ red
++ blue
++ green
++ yellow
++ orange
++ purple
++ baby blue
++ grey
+
 # MathStatPanels
 
 # Common methods
