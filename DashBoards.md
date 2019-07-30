@@ -112,7 +112,7 @@ This method pushes your DashBoard to grafana. A url must be set either through t
 |---|---|
 |hostNameArray| A list of host names|
 
-Removes all panels with the given host names from the DashBoard. This method causes the panels in the DashBoard to be reorganized so that no gaps in the panel layout. If no such host names are found in the dashboard's panels, prints the following:
+Removes all panels with the given host names from the DashBoard. This method causes the panels in the DashBoard to be reorganized to eliminate gaps in the panel layout. If no such host names are found in the dashboard's panels, prints the following:
 ```python
 "No panels with those hosts found in your dashboard!"
 ```
