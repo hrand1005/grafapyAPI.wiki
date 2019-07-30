@@ -81,7 +81,7 @@ myPanel = SingleStatPanel(... valueMaps=valueMap ...)
 
 #### rangeMaps example:
 
-rangeMaps convert ranges of values to text. Suppose you have an item that returns percent of available memory on a machine, and you want to display messages about a machine's available memory. You could do the following with rangeMaps:
+rangeMaps convert ranges of values to text. Suppose you have an item that returns percent of available memory on a machine, and you want to display messages about a machine's available memory. In a rangeMap, each dictionary needs a key value pair for "from", "to", and "text". You could do the following with rangeMaps:
 ```python
 rangeMap = [{ "from": "0",
               "text": "Urgent! Low Memory",
