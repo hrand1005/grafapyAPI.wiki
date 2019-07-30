@@ -21,7 +21,7 @@ The constructor of your GraphPanel object.
 |queryArray <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_| A list of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be displayed.|
 |yAxesLeftMinMax <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_yAxesLeftMinMax=None_| Two item array to set respective min/max values at the left hand side of your graph.|
 |JSON <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_| String argument for initializing panel with a json.|
-|absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Absolute link that can be accessed by clicking on this panel.|
+|absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| String for bsolute link that can be accessed by clicking on this panel.|
 |units <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_| String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units](https://github.com/hrand1005/grafapyAPI/wiki/Panels#units) for details.|
 
 NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray).
@@ -50,8 +50,15 @@ The constructor of your SingleStatPanel object.
 |valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| A dictionary that maps certain values to text in your panel. Example (include example here)|
 |rangeMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_rangeMaps=None_| A dictionary that maps ranges of values to text in your panel. Example (include example here)|
 |fontSize<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_fontSize="100%"| A string (with "%") defining the fontSize of your main value displayed on the SingleStatPanel. |
-|colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"] See our [colors example]() for details.|
-|thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50" See our [colors example]() for details.|
+|colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"]<br> See our [colors example]() for details.|
+|thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50"<br> See our [colors example]() for details.|
+|units<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_|String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application. See [units](https://github.com/hrand1005/grafapyAPI/wiki/Panels#units) for details.|
+|JSON<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_|String argument for initializing panel with a json.|
+|decimals<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_decimals=None_|Integer argument to set the number of decimals displayed in your panel|
+|sparkline<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_sparkline=None|Set to _True_ to activate the SingleStatPanel's sparklines option. INCLUDE PICTURE HERE|
+|colorBackground<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorBackground=None_|Set to _True_ to have the _background_ of your panel change in accordance with your colors and thresholds. See our [colors example]() for details.|
+|colorValue<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorValue=None_|Set to _True_ to have the _text_ of your panel change in accordance with your colors and thresholds. Note that if you set both colorBackground and colorValue equal to True, you won't be able to see the value! See our [colors example]() for details.|
+|absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Sting for absolute link that can be accessed by clicking on this panel.|
 
 # MathStatPanels
 
