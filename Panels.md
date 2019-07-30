@@ -13,7 +13,7 @@ GraphPanels create graphs of your data, where each [Query](https://github.com/hr
 
 ## GraphPanel()
 
-Constructor of your GraphPanel object.
+The constructor of your GraphPanel object.
 
 |Parameters/Defaults|Description|
 |---|---|
@@ -36,6 +36,12 @@ d.addPanels([myPanel])
 For more concrete applications, see our [examples](https://github.com/hrand1005/grafapyAPI/tree/master/examples).
 
 # SingleStatPanels
+
+SingleStatPanels show a particular piece of data, and can only display one [Query](https://github.com/hrand1005/grafapyAPI/wiki/Queries) at a time. SingleStatPanels are also quite customizable. They can change color, have special values mapped to text, sparklines (a small graphical depiction of recent changes in data), and absolute links to other grafana dashboards. 
+
+## SingleStatPanel()
+
+The constructor of your SingleStatPanel object.
 
 # MathStatPanels
 
