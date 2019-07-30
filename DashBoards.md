@@ -39,8 +39,8 @@ uid = pCtyz4HZk
 retrievedDash = DashBoard(url=url, uid=uid, token=token)
 ```
 Note that url, uid, and token must each be set in order to use this method!
-### json example
-You need only ensure that JSON is set to equal a json string.
+### json example: make dashboard from json file
+You need only ensure that JSON is set to equal a json string (no uid required).
 ```python
 path = "/tmp/dashboard.json"
 jDash = open(path)
@@ -50,8 +50,8 @@ jsonDash = DashBoard(JSON=JSON, token=token)
 ```
 NOTE: While token is not a required argument, it is necessary for pushing your dashboard to grafana.
 
-### new DashBoard example
-You _could_ create a new DashBoard object with no arguments at all. But a typical use might look like this:
+### new DashBoard example: create completely new dashboard
+You _could_ create a new DashBoard object with no arguments at all. But a typical use might look like this (no uid or json):
 ```python
 newDashBoard = DashBoard(title="My Dash", token=token, panelsPerRow=8, panelHeight=6)
 ```
