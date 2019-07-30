@@ -47,8 +47,8 @@ The constructor of your SingleStatPanel object.
 |---|---|
 |title<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_title="title"_| The title of your panel|
 |queryArray<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_queryArray=None_|A list of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be displayed. Note that SingleStatPanels can only display one Query at a time!|
-|valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| An array of dictionaries that maps certain values to text in your panel. See [valueMaps and rangeMaps]() for details.|
-|rangeMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_rangeMaps=None_| An array of dictionaries that maps ranges of values to text in your panel. See [valueMaps and rangeMaps]() for details.|
+|valueMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_valueMaps=None_| An array of dictionaries that maps certain values to text in your panel. See [valueMaps and rangeMaps](https://github.com/hrand1005/grafapyAPI/wiki/Panels#valuemaps-and-rangemaps) for details.|
+|rangeMaps<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_rangeMaps=None_| An array of dictionaries that maps ranges of values to text in your panel. See [valueMaps and rangeMaps](https://github.com/hrand1005/grafapyAPI/wiki/Panels#valuemaps-and-rangemaps) for details.|
 |fontSize<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_fontSize="100%"_| A string (with "%") defining the fontSize of your main value displayed on the SingleStatPanel. |
 |colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"]<br> See our [colors example]() for details.|
 |thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50"<br> See our [colors example]() for details.|
