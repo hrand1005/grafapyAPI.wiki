@@ -58,7 +58,7 @@ The constructor of your SingleStatPanel object.
 |sparkline<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_sparkline=None_|Set to _True_ to activate the SingleStatPanel's sparklines option. INCLUDE PICTURE HERE|
 |colorBackground<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorBackground=None_|Set to _True_ to have the _background_ of your panel change in accordance with your colors and thresholds. See our [colors example]() for details.|
 |colorValue<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorValue=None_|Set to _True_ to have the _text_ of your panel change in accordance with your colors and thresholds. Note that if you set both colorBackground and colorValue equal to True, you won't be able to see the value! See our [colors example]() for details.|
-|absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Sting for absolute link that can be accessed by clicking on this panel.|
+|absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| String for absolute link that can be accessed by clicking on this panel.|
 
 NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray).
 
@@ -128,6 +128,14 @@ To see completed code utilizing colors and thresholds, check out our [examples](
 
 # MathStatPanels
 
+The MathStatPanel class (type: "blackmirror1-singlestat-math-panel") is a child of SingleStatPanel. It looks almost identical to a SingleStatPanel, but it can show values that are the result of a mathematical operation performed on multiple [Queries](https://github.com/hrand1005/grafapyAPI/wiki/Queries). 
+
+## MathStatPanel()
+The constructor for your MathStatPanel object. This constructor supports all of the arguments found in [SingleStatPanel()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#singlestatpanel) plus the _math_ parameter:
+
+|Parameters/Defaults|Description|
+|---|---|
+|math<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_math=""_|String argument that performs an operation on the panel's Queries, using each Query's alias as a variable name.|
 
 
 # Common methods
