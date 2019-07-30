@@ -122,7 +122,7 @@ colorList = ["green", "yellow", "red"]
 thresholds = "1, 4"                      
 
 #set colorBackground to True!
-myPanel = SingleStatPanel(colors=colorList, thresholds=thresholds, colorBackground=True)
+myPanel = SingleStatPanel(... colors=colorList, thresholds=thresholds, colorBackground=True ...)
 ```
 
 # MathStatPanels
