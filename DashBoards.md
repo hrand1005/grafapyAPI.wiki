@@ -30,9 +30,9 @@ The constructor of your DashBoard object.
 | panelHeight<br>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelHeight=8_ | Sets the height for the panels in your DashBoard. All panels will be of equal height.|
 
 Below are three common ways to use the DashBoard() class:
-### uid example
+### uid example: pull dashboard from grafana
 Make sure uid, token, and url are set. Here's what initializing a DashBoard with this url would look like:
-FULL URL = https://example/api/dashboards/uid/pCtyz4HZk
+FULL URL = [https://example/api/dashboards/uid/pCtyz4HZk](#)
 ```python
 url = https://example/api/dashboards/uid/
 uid = pCtyz4HZk
