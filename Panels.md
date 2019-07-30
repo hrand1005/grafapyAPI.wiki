@@ -68,6 +68,20 @@ valueMaps and rangeMaps convert certain values or ranges of values to text in yo
 
 #### valueMaps example
 
+Let's say you have an item 'ICMP ping' that returns 1 if a machine can be pinged and 0 if it's unavailable. A value map could map these values to appropriate text:
+```python
+valueMap = [{
+          "op": "=",
+          "text": "Unreachable",
+          "value": "0"
+        },
+        {
+          "op": "=",
+          "text": "Reacheable",
+          "value": "1"
+        }]
+```
+
 # MathStatPanels
 
 # Common methods
