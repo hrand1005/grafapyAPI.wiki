@@ -31,7 +31,7 @@ The constructor of your DashBoard object.
 
 Below are three common ways to use the DashBoard() class:
 ### uid example: pull dashboard from grafana
-Here's what initializing a DashBoard with this url would look like:
+Here's what initializing a DashBoard with this url would look like:<br>
 FULL URL = https://<span></span>example/api/dashboards/uid/pCtyz4HZk
 ```python
 url = https://example/api/dashboards/uid/
