@@ -128,6 +128,8 @@ To see completed code utilizing colors and thresholds, check out our [examples](
 
 # MathStatPanels
 
+
+
 # Common methods
 
 ## addQueries(queryArray)
