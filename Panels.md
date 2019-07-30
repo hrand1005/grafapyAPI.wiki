@@ -110,6 +110,17 @@ Setting colors in SingleStatPanels can make your dashboards look prettier, but t
 + baby blue
 + grey
 
+#### colors example:
+
+Suppose you oversee a computer lab, and want to see which machines are currently in use. You could use colors to indicate various statuses for your machines; green is available (no logged on users), yellow is a machine with at least one user logged on, and red is a machine that's being used by four or more users. Here's how you would use grafapy to make such a panel:
+```python
+colorList = ["green", "yellow", "red"]   #notice that the colors are in order from least users to most
+thresholds = "1, 4"                      #after 1 is reached, a panel will from green to yellow, and after four
+                                         #from yellow to red
+                                         #set colorBackground to True!
+myPanel = SingleStatPanel(colors=colorList, thresholds=thresholds, colorBackground=True)
+```
+
 # MathStatPanels
 
 # Common methods
