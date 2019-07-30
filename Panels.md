@@ -124,6 +124,7 @@ thresholds = "1, 4"
 #set colorBackground to True!
 myPanel = SingleStatPanel(... colors=colorList, thresholds=thresholds, colorBackground=True ...)
 ```
+To see completed code utilizing colors and thresholds, check out our [examples](https://github.com/hrand1005/grafapyAPI/tree/master/examples).
 
 # MathStatPanels
 
