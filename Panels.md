@@ -60,6 +60,14 @@ The constructor of your SingleStatPanel object.
 |colorValue<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorValue=None_|Set to _True_ to have the _text_ of your panel change in accordance with your colors and thresholds. Note that if you set both colorBackground and colorValue equal to True, you won't be able to see the value! See our [colors example]() for details.|
 |absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| Sting for absolute link that can be accessed by clicking on this panel.|
 
+NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray).
+
+### valueMaps and rangeMaps
+
+valueMaps and rangeMaps convert certain values or ranges of values to text in your SingleStatPanel. They can be set to equal an array of dictionaries that details what values get mapped to text. 
+
+#### valueMaps example
+
 # MathStatPanels
 
 # Common methods
