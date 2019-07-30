@@ -2,9 +2,9 @@
 #### Methods
 
 + [DashBoard()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard)
-   + [uid example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#uid-example)
-   + [json example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#json-example)
-   + [new DashBoard example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#new-dashboard-example)
+   + [uid example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#uid-example-pull-dashboard-from-grafana)
+   + [json example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#json-example-make-dashboard-from-json-file)
+   + [new DashBoard example](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#new-dashboard-example-create-completely-new-dashboard)
 + [addPanels()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#addpanelspanelarray)
 + [exportToJSON()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#exporttojson)
 + [getPanels()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#getpanels)
