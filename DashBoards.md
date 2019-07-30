@@ -63,7 +63,7 @@ NOTE: Grafana's dashboards are 24 units wide. For this reason, having panelsPerR
 |---|---|
 |panelArray| A list of [panel objects](https://github.com/hrand1005/grafapyAPI/wiki/Panels) to be added to your dashboard. 
 
-_addPanels()_  adds a list supported panel objects to your DashBoard. It does this by adding the uniformly sized panels (set by panelsPerRow and panelHeight DashBoard arguments) in order, from left to right. It also assigns each panel an ID. The panel IDs range from 0 (the first panel in the top left corner of your DashBoard) to numberOfPanels - 1 (bottom-right panel id).
+_addPanels()_  adds a list of supported panel objects to your DashBoard. It does this by adding the uniformly sized panels (set by panelsPerRow and panelHeight DashBoard arguments) in order, from left to right. It also assigns each panel an ID. The panel IDs range from 0 (the first panel in the top left corner of your DashBoard) to numberOfPanels - 1 (bottom-right panel id).
 
 ### addPanels example
 ```python
@@ -71,7 +71,7 @@ d = DashBoard()
 panel1 = GraphPanel()
 panel2 = SingleStatPanel()
 panel3 = MathStatPanel()
-d.addPanels(["panel1", "panel2", "panel3"])
+d.addPanels([panel1, panel2, panel3])
 ```
 
 # exportToJSON()
