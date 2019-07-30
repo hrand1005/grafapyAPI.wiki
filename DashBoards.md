@@ -14,7 +14,7 @@
 + [removePanelsByTitle()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#removepanelsbytitletitlearray)
 + [rename()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#renametitle)
 
-The grafapy DashBoard object is designed to reflect it's function in Grafana. Strictly speaking, you don't need any arguments to create a dashboard object, but you will likely wish to familiarize yourself with the constructor's optional parameters to make the most of your your DashBoards.
+The grafapy DashBoard object is designed to reflect it's function in Grafana. Strictly speaking, you don't need any arguments to create a dashboard object, but you will likely wish to familiarize yourself with the constructor's optional parameters to make the most of your DashBoards.
 
 # DashBoard()
 The constructor of your DashBoard object.
