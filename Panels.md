@@ -66,9 +66,9 @@ NOTE: If you provide a JSON argument, your panel will be initialized from the JS
 
 valueMaps and rangeMaps convert certain values or ranges of values to text in your SingleStatPanel. They can be set to equal an array of dictionaries that details what values get mapped to text. 
 
-#### valueMaps example
+#### valueMaps example:
 
-Let's say you have an item 'ICMP ping' that returns 1 if a machine can be pinged and 0 if it's unavailable. A value map could map these values to appropriate text:
+Let's say you have an item 'ICMP ping' that returns 1 if a machine can be pinged and 0 if it's unavailable. A value map could map these values to appropriate text. To create a value map, make a list with a dictionary for each distinct mapped value with "op", "text", and "value" keys:
 ```python
 valueMap = [{ "op": "=",
               "text": "Unreachable",
@@ -76,6 +76,26 @@ valueMap = [{ "op": "=",
             { "op": "=",
               "text": "Reacheable",
               "value": "1" }]
+myPanel = SingleStatPanel(... valueMaps=valueMap ...)
+```
+
+#### rangeMaps example:
+
+rangeMaps convert ranges of values to text. Suppose you have an item that returns percent of available memory on a machine, and you want to display messages about a machine's available memory. You could do the following with rangeMaps:
+```python
+rangeMap = [{ "from": "0",
+              "text": "Urgent! Low Memory",
+              "to": ".1"},
+            { "from": ".1",
+              "text": "Low Memory",
+              "to": ".3"},
+            { "from": ".3",
+              "text": "Average Memory Availability",
+              "to": ".7"},
+            { "from": ".7",
+              "text": "High Memory Availability",
+              "to": "1"}]
+myPanel = SingleStatPanel(... rangeMaps=rangeMap ...)
 ```
 
 # MathStatPanels
