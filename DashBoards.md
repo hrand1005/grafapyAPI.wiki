@@ -26,7 +26,7 @@ The constructor of your DashBoard object.
 | token<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_token=None_            | Necessary authentication to push DashBoard objects to Grafana. See [Grafana how-to](https://grafana.com/docs/tutorials/api_org_token_howto/) for details.|
 | url<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_url=None_                | Set this equal to the existing DashBoard you wish to retrieve or the url you wish to post to. Do not include uid in this url. Note that a post URL can also be set in the [push() method](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#pushposturlnone)|
 | JSON<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_              | Use this option to load a DashBoard from a json file. Note: not all panel types are supported by  grafapy, so not all panels will be initialized as objects. |
-| panelsPerRow<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelsPerRow=2_ | Sets the number of panels per row in your DashBoard. All panels will be of equal length.|
+| panelsPerRow<br>    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelsPerRow=2_ | Sets the number of panels per row in your DashBoard. All panels will be of equal width.|
 | panelHeight<br>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_panelHeight=8_ | Sets the height for the panels in your DashBoard. All panels will be of equal height.|
 
 NOTE: If a uid is set, a DashBoard object will be initialized using provided token and url to retrieve an existing Grafana dashboard. uid, token and url must all be set to do this! If no uid is set, the DashBoard may be initialized with a json file by setting the JSON parameter. If neither uid or JSON are set, then a new DashBoard will be created with the other optional arguments. 
