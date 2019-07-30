@@ -68,7 +68,7 @@ valueMaps and rangeMaps convert certain values or ranges of values to text in yo
 
 #### valueMaps example:
 
-Let's say you have an item 'ICMP ping' that returns 1 if a machine can be pinged and 0 if it's unavailable. A value map could map these values to appropriate text. To create a value map, make a list with a dictionary for each distinct mapped value with "op", "text", and "value" keys:
+Let's say you have an item _ICMP ping_ that returns 1 if a machine can be pinged and 0 if it's unavailable. A value map could map these values to appropriate text. To create a value map, make a list with a dictionary for each distinct mapped value with "op", "text", and "value" keys:
 ```python
 valueMap = [{ "op": "=",
               "text": "Unreachable",
