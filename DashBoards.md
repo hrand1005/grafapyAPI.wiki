@@ -31,13 +31,14 @@ The constructor of your DashBoard object.
 
 Below are three common ways to use the DashBoard() class:
 ### uid example: pull dashboard from grafana
-Make sure uid, token, and url are set. Here's what initializing a DashBoard with this url would look like:
+Here's what initializing a DashBoard with this url would look like:
 FULL URL = https://<span></span>example/api/dashboards/uid/pCtyz4HZk
 ```python
 url = https://example/api/dashboards/uid/
 uid = pCtyz4HZk
 retrievedDash = DashBoard(url=url, uid=uid, token=token)
 ```
+Note that url, uid, and token must each be set in order to use this method!
 ### json example
 You need only ensure that JSON is set to equal a json string.
 ```python
