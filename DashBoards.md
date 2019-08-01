@@ -104,7 +104,7 @@ else:
 |---|---|
 |postURL <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_postURL=None_| Address where your DashBoard will be posted. If not provided, this parameter gets set to equal the url provided in the [DashBoard constructor](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard).|
 
-This method pushes your DashBoard to grafana. A url must be set either through the [DashBoard's constructor](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard) or this method's argument in order to push to grafana. If the pushed DashBoard matches title/uid of an existing DashBoard, the existing DashBoard will be overwritten.
+This method pushes your DashBoard to grafana. A url must be set either through the [DashBoard's constructor](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard) or this method's argument in order to push to grafana. If the pushed DashBoard matches title/uid of an existing DashBoard, the existing DashBoard will be overwritten. This method also returns the response to the request to post your DashBoard.
 
 # removePanelsByHost(hostNameArray)
 
