@@ -141,11 +141,11 @@ The constructor for your MathStatPanel object. This constructor supports all of 
 
 ### MathStatPanel example
 
-Suppose you oversee various computer labs, and want to be able to see how many users are logged in for each. Here's how you could create a MathStatPanel to find the total number of logged in users for a lab:
+Suppose you oversee various computer labs, and want to be able to see how many users are logged in for each. Here's how you could create a MathStatPanel to find the total number of logged in users for a lab, given an array of host names called 'lab':
 ```python
 queries = []
 math = ""
-for host in group:
+for host in lab:
    q = Query(host, "Number of logged in users", alias=host)
    queries.append(q)
    math = host + "+"
