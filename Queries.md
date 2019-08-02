@@ -11,4 +11,4 @@ The constructor of your Query object. The constructor _requires_ a host and an i
 |group<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_group="/.*/"_|A string group to which your host belongs (as configured in zabbix)|
 |application<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_application=None_|A string application to which your item belongs (as configured in zabbix)|
 |mode<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_mode=None_|Integer corresponding to the type of data displayed in your Query. Defaults to metric queries. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_mode=0 for metric queries<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mode=2 for text queries_|
-|alias<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_alias=None_|An optionally set name for your data. Note that certain panel operations require aliases, such as the [MathStatPanel](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanels)|
+|alias<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_alias=None_|An optionally set name for your data. Note that certain panel operations require aliases, such as the [MathStatPanel](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanels).|
