@@ -166,19 +166,59 @@ This method is an alternative to providing queries in your panel's constructor.
 
 ## containsHost(hostName)
 
+|Parameters/Defaults|Description|
+|---|---|
+|hostName| Name of host. If found in the panel's queries, returns True. Else returns False|
+
 ## containsItem(itemName)
+
+|Parameters/Defaults|Description|
+|---|---|
+|itemName| Name of item. If the item is found in the panel's queries, returns True. Else returns False|
 
 ## getDictionary()
 
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns panel's underlying dictionary in python format|
+
+This method can be used by a user to manually make changes to a panel object at the low level in python.
+
 ## getID()
+
+|Parameters/Defaults|Description|
+|---|---|
+|None|Return's panels id|
+
+Panels that have been added to a dashboard will be assigned an ID between 0 and the number of total panels in the dashboard. 
 
 ## getPosition()
 
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns a list [x, y] of the panel's coordinates in a dashboard.|
+
 ## getQueries()
+
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns a list of the panel's [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries).|
 
 ## getSize()
 
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns a list of this panel's size [height, width].|
+
+Grafapy sets panel's sizes according to the arguments provided in their dashboard. See 'panelsPerRow' and 'panelHeight' in [DashBoard()](https://github.com/hrand1005/grafapyAPI/wiki/DashBoards#dashboard).
+
 ## getTitle()
+
+|Parameters/Defaults|Description|
+|---|---|
+|None|Returns this panel's title.|
 
 ## getType()
 
+|Parameters/Defaults|Description|
+|None|Returns this panel's type.|
