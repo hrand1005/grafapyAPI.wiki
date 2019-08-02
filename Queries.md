@@ -21,3 +21,31 @@ host = "Machine 1"
 item = "Processor load (1 min average per core)"
 q = Query(host, item, group="All Machines", application="CPU", alias="myQuery")
 ```
+
+# Getters
+
+Query's methods are simply getters for each of it's data members. May return 'None'.
+
+## getAlias()
+
+Returns this Query's alias.
+
+## getApplication()
+
+Returns this Query's application. 
+
+## getGroup()
+
+Returns this Query's group.
+
+## getHost()
+
+Returns this Query's host.
+
+## getItem()
+
+Returns this Query's item.
+
+## getMode()
+
+Returns this Query's mode.
