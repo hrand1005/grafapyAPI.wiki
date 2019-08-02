@@ -151,6 +151,7 @@ for host in lab:
    math = host + "+"
 myPanel = MathStatPanel(title="Logged in users for group1", math=math[:-1], postfix=" user(s)", queryArray=queries)
 ```
+See our [examples](https://github.com/hrand1005/grafapyAPI/tree/master/examples) for more on MathStatPanels.
 
 # Common methods
 
