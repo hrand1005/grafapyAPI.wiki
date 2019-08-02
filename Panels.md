@@ -221,4 +221,5 @@ Grafapy sets panel's sizes according to the arguments provided in their dashboar
 ## getType()
 
 |Parameters/Defaults|Description|
+|---|---|
 |None|Returns this panel's type.|
