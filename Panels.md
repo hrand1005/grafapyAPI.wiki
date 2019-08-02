@@ -52,14 +52,14 @@ The constructor of your SingleStatPanel object.
 |fontSize<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_fontSize="100%"_| A string (with "%") defining the fontSize of your main value displayed on the SingleStatPanel. |
 |prefix<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_prefix=None_| A string prefix to show up before your value in the panel.|
 |postfix<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_postfix=None_| A string postfix to show up after your value in the panel.|
-|colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"]<br> See our [colors example]() for details.|
-|thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50"<br> See our [colors example]() for details.|
+|colors<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colors=None_|A list of colors that corresponds to thresholds parameters. This can be used to represent different states. Example: ["green", "yellow", "red"]<br> See our [colors example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors-example) for details.|
+|thresholds<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_thresholds=None_|A string to set to determine what ranges of values correspond to your provided colors. Should be provided with same formatting as in the thresholds field in grafana. Example: thresholds="10, 50"<br> See our [colors example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors-example) for details.|
 |units<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_units=None_|String of a supported unit type in grafana, as would appear in your dashboard's json under a panel's 'format' key. Note that the unit name found in the dashboard's json does not always match the name shown in the grafana application.|
 |JSON<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_JSON=None_|String argument for initializing panel with a json.|
 |decimals<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_decimals=None_|Integer argument to set the number of decimals displayed in your panel|
 |sparkline<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_sparkline=None_|Set to _True_ to activate the SingleStatPanel's sparklines option. INCLUDE PICTURE HERE|
-|colorBackground<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorBackground=None_|Set to _True_ to have the _background_ of your panel change in accordance with your colors and thresholds. See our [colors example]() for details.|
-|colorValue<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorValue=None_|Set to _True_ to have the _text_ of your panel change in accordance with your colors and thresholds. Note that if you set both colorBackground and colorValue equal to True, you won't be able to see the value! See our [colors example]() for details.|
+|colorBackground<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorBackground=None_|Set to _True_ to have the _background_ of your panel change in accordance with your colors and thresholds. See our [colors example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors-example) for details.|
+|colorValue<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_colorValue=None_|Set to _True_ to have the _text_ of your panel change in accordance with your colors and thresholds. Note that if you set both colorBackground and colorValue equal to True, you won't be able to see the value! See our [colors example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors-example) for details.|
 |absLink <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_absLink=None_| String for absolute link that can be accessed by clicking on this panel.|
 
 NOTE: If you provide a JSON argument, your panel will be initialized from the JSON, and not from your other arguments, although you may be able to add more Queries later with [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray).
@@ -154,4 +154,31 @@ myPanel = MathStatPanel(title="Logged in users for group1", math=math[:-1], post
 
 # Common methods
 
+The following methods can be called on any panel object. 
+
 ## addQueries(queryArray)
+
+|Parameters/Defaults|Description|
+|---|---|
+|queryList| List of [Query objects](https://github.com/hrand1005/grafapyAPI/wiki/Queries) to be added to your panel|
+
+This method is an alternative to providing queries in your panel's constructor. 
+
+## containsHost(hostName)
+
+## containsItem(itemName)
+
+## getDictionary()
+
+## getID()
+
+## getPosition()
+
+## getQueries()
+
+## getSize()
+
+## getTitle()
+
+## getType()
+
