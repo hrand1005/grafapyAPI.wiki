@@ -2,7 +2,7 @@ A panel determines how a data query is portrayed in your grafana dashboard. As a
 
 Contents
 + [GraphPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#graphpanels)
-   +[new GraphPanel Example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#new-graphpanel-example)
+   + [new GraphPanel Example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#new-graphpanel-example)
 + [SingleStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#singlestatpanels)
 + [MathStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanels)
 + [Common Methods](https://github.com/hrand1005/grafapyAPI/wiki/Panels#common-methods)
