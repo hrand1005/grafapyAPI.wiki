@@ -2,10 +2,29 @@ A panel determines how a data query is portrayed in your grafana dashboard. As a
 
 Contents
 + [GraphPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#graphpanels)
+   + [GraphPanel()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#graphpanel)
    + [new GraphPanel Example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#new-graphpanel-example)
 + [SingleStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#singlestatpanels)
+   + [SingleStatPanel()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#singlestatpanel)
+   + [valueMaps and rangeMaps](https://github.com/hrand1005/grafapyAPI/wiki/Panels#valuemaps-and-rangemaps)
+      + [valueMaps example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#valuemaps-example)
+      + [rangeMaps example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#rangemaps-example)
+   + [colors](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors)
+      + [colors example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#colors-example)
 + [MathStatPanels](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanels)
+   + [MathStatPanel()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanel)
+   + [MathStatPanel example](https://github.com/hrand1005/grafapyAPI/wiki/Panels#mathstatpanel-example)
 + [Common Methods](https://github.com/hrand1005/grafapyAPI/wiki/Panels#common-methods)
+   + [addQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#addqueriesqueryarray)
+   + [containsHost()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#containshosthostname)
+   + [containsItem()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#containsitemitemname)
+   + [getDictionary()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#getdictionary)
+   + [getID()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#getid)
+   + [getPosition()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#getposition)
+   + [getQueries()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#getqueries)
+   + [getSize()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#getsize)
+   + [getTitle()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#gettitle)
+   + [getType()](https://github.com/hrand1005/grafapyAPI/wiki/Panels#gettype)
 
 # GraphPanels
 
